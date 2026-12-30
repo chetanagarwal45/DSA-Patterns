@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Sliding Window
+- [Longest Substring Without Repeating Characters](./LeetCode/Medium/Longest%20Substring%20Without%20Repeating%20Characters) - *Medium*
 - [Fruit Into Baskets](./LeetCode/Medium/Fruit%20Into%20Baskets) - *Medium*
 - [Longest Substring with K Uniques](./GeeksForGeeks/Medium/Longest%20Substring%20with%20K%20Uniques) - *Medium*
 - [Max Sum Subarray of Size K](./GeeksForGeeks/Easy/Max%20Sum%20Subarray%20of%20Size%20K) - *Easy*
