@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Sliding Window
+- [Minimum Window Substring](./LeetCode/Hard/Minimum%20Window%20Substring) - *Hard*
 - [Longest Repeating Character Replacement](./LeetCode/Medium/Longest%20Repeating%20Character%20Replacement) - *Medium*
 - [Longest Substring Without Repeating Characters](./LeetCode/Medium/Longest%20Substring%20Without%20Repeating%20Characters) - *Medium*
 - [Fruit Into Baskets](./LeetCode/Medium/Fruit%20Into%20Baskets) - *Medium*
