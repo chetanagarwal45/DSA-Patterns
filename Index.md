@@ -18,4 +18,5 @@ All solved problems organized by pattern/category.
 - [Linked List Cycle](./LeetCode/Easy/Linked%20List%20Cycle) - *Easy*
 
 ## slow and fast pointers in array
+- [Happy Number](./LeetCode/Easy/Happy%20Number) - *Easy*
 - [Find the Duplicate Number](./LeetCode/Medium/Find%20the%20Duplicate%20Number) - *Medium*
