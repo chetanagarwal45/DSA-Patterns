@@ -22,4 +22,5 @@ All solved problems organized by pattern/category.
 - [Find the Duplicate Number](./LeetCode/Medium/Find%20the%20Duplicate%20Number) - *Medium*
 
 ## kadane pattern
+- [Minimum Sum Subarray](./GeeksForGeeks/Medium/Minimum%20Sum%20Subarray) - *Medium*
 - [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) - *Medium*
