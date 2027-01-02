@@ -20,3 +20,6 @@ All solved problems organized by pattern/category.
 ## slow and fast pointers in array
 - [Happy Number](./LeetCode/Easy/Happy%20Number) - *Easy*
 - [Find the Duplicate Number](./LeetCode/Medium/Find%20the%20Duplicate%20Number) - *Medium*
+
+## kadane pattern
+- [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) - *Medium*
